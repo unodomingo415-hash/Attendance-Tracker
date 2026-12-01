@@ -105,9 +105,13 @@ document.getElementById("remarks").innerHTML =
     "Remarks: " + "Fair attendance";
 }
 
- else {
+ else if (rate < 60){
     document.getElementById("remarks").innerHTML =
     "Remarks: " + "Low attendance";
+}
+else {
+     document.getElementById("remarks").innerHTML =
+    "Remarks: " + "No attendance";
 }
 };
 
