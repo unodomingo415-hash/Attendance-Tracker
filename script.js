@@ -100,18 +100,19 @@ document.getElementById("rate").innerHTML =
 document.getElementById("remarks").innerHTML =
     "Remarks: " + "Good attendance";
     }
- else if (rate == 60) {
-    document.getElementById("remarks").innerHTML =
-    "Remarks: " + "Fair attendance";
+ else if (rate == 0) {
+     document.getElementById("remarks").innerHTML =
+    "Remarks: " + "No attendance";
 }
+    
 
- else if (rate < 60){
+ else if (rate <= 40){
     document.getElementById("remarks").innerHTML =
     "Remarks: " + "Low attendance";
 }
 else {
      document.getElementById("remarks").innerHTML =
-    "Remarks: " + "No attendance";
+    "Remarks: " + "Fair attendance";
 }
 };
 
