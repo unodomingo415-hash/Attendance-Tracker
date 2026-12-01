@@ -85,15 +85,16 @@ else if (yaz == "Absent") {
 else if (kurt == "Absent") {
     absent++;
 }
-
-rate = (present / 5) * 100;
-
+    
 document.getElementById("PC").innerHTML =
     "Present: " + present;
 
 document.getElementById("AC").innerHTML =
     "Absent: " + absent;    
-document.getElementById("rate").innerHTML =
+    
+rate = (present / 5) * 100;
+    
+    document.getElementById("rate").innerHTML =
     "Attendance rate: " + rate + "%";
 
     if (rate >= 80) {
