@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Attendace tracker </title>
+     <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+
+    
+    
+<h1>Group 2 Student Attendance</h1>
+<div id="page">
+  <div id="students">
+<h2>Students</h2>
+
+
+
+<div>
+    <label id="Kish">Kish</label>
+</div>
+
+<button class="Attendance" onclick="addAttendance('Kish', 'Present')">Present</button>
+<button onclick="addAttendance('Kish', 'Absent')">Absent</button>
+
+<div>
+    <label id="Renz">Renz</label>
+</div>
+
+<button onclick="addAttendance('Renz', 'Present')">Present</button>
+<button onclick="addAttendance('Renz', 'Absent')">Absent</button>
+
+<div>
+    <label id="Janna">Janna</label>
+</div>
+
+<button onclick="addAttendance('Janna', 'Present')">Present</button>
+<button onclick="addAttendance('Janna', 'Absent')">Absent</button>
+
+<div>
+    <label id="Yaz">Yaz</label>
+</div>
+
+<button onclick="addAttendance('Yaz', 'Present')">Present</button>
+<button onclick="addAttendance('Yaz', 'Absent')">Absent</button>
+
+<div>
+    <label id="Kurt">Kurt</label>
+</div>
+
+<button onclick="addAttendance('Kurt', 'Present')">Present</button>
+<button onclick="addAttendance('Kurt', 'Absent')">Absent</button>
+
+</div>
+ 
+
+<div id="summary">
+<h2>Summary</h2>
+<p id="PC">Present: 0</p>
+<p id="AC">Absent: 0</p>
+<p id="rate">Attendance rate: 0%</p>
+<p id="remarks">Remarks: No attendance</p>
+<button id="reset" onclick="resetTrack()">Reset Attendance</button>
+</div>
+
+
+</div>
+<script src="script.js"></script>
+
+  </body>
+  </html>
+  
